@@ -1,0 +1,24 @@
+# Gradle
+.gradle/
+build/
+*.jar
+
+# Environment
+.env
+.env.local
+.env.*.local
+.env.docker
+!.env.example
+!.env.docker.example
+
+# IDE
+.idea/
+*.iml
+.vscode/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
